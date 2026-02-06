@@ -34,8 +34,8 @@ class Form
 	public:
 		Form();
 		Form(string name, int signGrade, int execGrade);
-		Form(Form& other);
-		Form&	operator=(Form& other);
+		Form(const Form& other);
+		Form&	operator=(const Form& other);
 		~Form();
 		string		getName() const;
 		int			getSignGrade() const;
