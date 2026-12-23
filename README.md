@@ -8,6 +8,7 @@ time, from the first class to the STL.
 | Module | Topic |
 |---|---|
 | [cpp00](cpp00/) | Namespaces, classes, member functions, stdio streams |
+| [cpp01](cpp01/) | Memory allocation, references, pointers to members |
 | [cpp02](cpp02/) | Ad-hoc polymorphism, operator overloading, orthodox canonical form |
 | [cpp03](cpp03/) | Inheritance |
 | [cpp04](cpp04/) | Subtype polymorphism, abstract classes, interfaces |
